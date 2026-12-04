@@ -5,7 +5,7 @@
 	"compatibility_date": "2025-12-02",
 	"workers_dev": false,
 	"routes": [{ "pattern": "download.melodist.studio", "custom_domain": true }],
-	"analytics_engine_datasets": [{ "binding": "CLICKS", "dataset": "melodist_download_clicks" }],
+	"analytics_engine_datasets": [{ "binding": "MELODIST_DOWNLOADS", "dataset": "melodist_download_dot" }],
 	"vars": {
 		// The OneLink short link. Its media source and fallbacks are set in
 		// AppsFlyer; query parameters on a click (c, af_sub1) override per link.

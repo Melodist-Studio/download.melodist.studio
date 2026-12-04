@@ -13,7 +13,7 @@
  *   af_sub1   the page the link was on
  */
 
-// Env (the vars and the CLICKS binding) is generated from wrangler.jsonc by
+// Env (the vars and the MELODIST_DOWNLOADS binding) is generated from wrangler.jsonc by
 // `npm run types` into worker-configuration.d.ts.
 
 type Platform = "ios" | "android" | "other";
@@ -96,7 +96,7 @@ export default {
 			referrerHost = new URL(request.headers.get("referer") ?? "").host;
 		} catch {}
 		try {
-			env.CLICKS.writeDataPoint({
+			env.MELODIST_DOWNLOADS.writeDataPoint({
 				indexes: [platform],
 				blobs: [
 					platform,

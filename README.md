@@ -19,7 +19,7 @@ The melodist.studio app banner links to `https://download.melodist.studio/?c=sma
 
 ## Click data
 
-Each click is one data point in the Workers Analytics Engine dataset `melodist_download_clicks`. No IP address, user agent or cookie is stored.
+Each click is one data point in the Workers Analytics Engine dataset `melodist_download_dot`. No IP address, user agent or cookie is stored.
 
 | Column | Value |
 | --- | --- |
@@ -35,7 +35,7 @@ Query it with the [Analytics Engine SQL API](https://developers.cloudflare.com/a
 
 ```sql
 SELECT blob1 AS platform, blob3 AS campaign, blob4 AS page, SUM(_sample_interval) AS clicks
-FROM melodist_download_clicks
+FROM melodist_download_dot
 WHERE timestamp > NOW() - INTERVAL '7' DAY
 GROUP BY platform, campaign, page
 ORDER BY clicks DESC
