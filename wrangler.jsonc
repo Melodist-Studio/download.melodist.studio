@@ -1,0 +1,18 @@
+// download.melodist.studio: logs each download-link click, then redirects.
+{
+	"name": "melodist-download",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-12-02",
+	"workers_dev": false,
+	"routes": [{ "pattern": "download.melodist.studio", "custom_domain": true }],
+	"analytics_engine_datasets": [{ "binding": "CLICKS", "dataset": "melodist_download_clicks" }],
+	"vars": {
+		// The OneLink short link. Its media source and fallbacks are set in
+		// AppsFlyer; query parameters on a click (c, af_sub1) override per link.
+		// Empty means redirect straight to the App Store or Google Play.
+		"ONELINK_URL": "https://melodist-download.onelink.me/wq8g/qo1dfajd",
+		// Optional: App Store Connect provider token for campaign links (pt=...).
+		"APP_STORE_PROVIDER_TOKEN": ""
+	},
+	"observability": { "enabled": true }
+}
