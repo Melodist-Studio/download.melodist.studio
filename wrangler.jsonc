@@ -7,10 +7,11 @@
 	"routes": [{ "pattern": "download.melodist.studio", "custom_domain": true }],
 	"analytics_engine_datasets": [{ "binding": "MELODIST_DOWNLOADS", "dataset": "melodist_download_dot" }],
 	"vars": {
-		// The OneLink short link. Its media source and fallbacks are set in
+		// The OneLink short link, on the go.melodist.studio branded domain so
+		// tracker blocklists that cover onelink.me don't break it. Its media source and fallbacks are set in
 		// AppsFlyer; query parameters on a click (c, af_sub1) override per link.
 		// Empty means redirect straight to the App Store or Google Play.
-		"ONELINK_URL": "https://melodist-download.onelink.me/wq8g/qo1dfajd",
+		"ONELINK_URL": "https://go.melodist.studio/wq8g/qo1dfajd",
 		// Optional: App Store Connect provider token for campaign links (pt=...).
 		"APP_STORE_PROVIDER_TOKEN": ""
 	},
